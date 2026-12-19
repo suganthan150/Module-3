@@ -34,3 +34,4 @@ print("New string:", remove(s))
 <img width="367" height="158" alt="image" src="https://github.com/user-attachments/assets/d30d547e-1a26-4047-a071-923eb44b8b78" />
 
 ## Result
+the output was verified sucessfully
