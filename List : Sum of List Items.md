@@ -25,3 +25,4 @@ print("Sum of list items:", total)
 <img width="433" height="97" alt="image" src="https://github.com/user-attachments/assets/06d1429d-0038-41a1-8396-fbae86673e81" />
 
 ## Result
+the output was verified sucessfully.
