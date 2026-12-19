@@ -33,3 +33,4 @@ print(l1)
 <img width="260" height="138" alt="image" src="https://github.com/user-attachments/assets/8c11a425-de1e-478f-8ef0-190b75c4a470" />
 
 ## Result
+the output was verified sucessfully
