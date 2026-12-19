@@ -27,3 +27,4 @@ else:
 <img width="307" height="136" alt="image" src="https://github.com/user-attachments/assets/46061dbc-9249-4452-8f06-ddd3f0567a49" />
 
 ## Result
+the output was verified sucessfully
