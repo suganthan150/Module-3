@@ -22,3 +22,4 @@ print(8 in x)
 <img width="312" height="180" alt="image" src="https://github.com/user-attachments/assets/8d2a1d44-9df3-48ea-95d6-248e45d3b5c4" />
 
 ## Result
+the output was verified sucessfully
